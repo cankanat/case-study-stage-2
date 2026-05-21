@@ -1,0 +1,52 @@
+pazar,urun,model,MAE,RMSE,MAPE,MASE
+A Pazarı,Ürün-A,Seasonal Naive,13051.2,18388.5,13.17,1.113
+A Pazarı,Ürün-A,LightGBM (MF dahil),14296.8,18793.3,15.25,1.219
+A Pazarı,Ürün-A,LightGBM (MF hariç),16258.3,22692.0,16.84,1.387
+A Pazarı,Ürün-B,Seasonal Naive,9433.8,13049.2,11.86,0.856
+A Pazarı,Ürün-B,LightGBM (MF dahil),11745.6,14551.0,15.33,1.066
+A Pazarı,Ürün-B,LightGBM (MF hariç),13723.9,17158.1,18.26,1.246
+A Pazarı,Ürün-C,Seasonal Naive,3914.2,4135.7,24.39,2.685
+A Pazarı,Ürün-C,LightGBM (MF dahil),1115.8,1369.4,6.8,0.766
+A Pazarı,Ürün-C,LightGBM (MF hariç),1207.6,1409.9,7.39,0.829
+A Pazarı,Ürün-D,Seasonal Naive,1122.7,1327.4,11.32,0.526
+A Pazarı,Ürün-D,LightGBM (MF dahil),1046.6,1255.8,10.53,0.49
+A Pazarı,Ürün-D,LightGBM (MF hariç),1048.7,1248.8,10.55,0.491
+A Pazarı,Ürün-E,Seasonal Naive,2229.2,2338.4,27.04,3.262
+A Pazarı,Ürün-E,LightGBM (MF dahil),931.9,1117.9,11.13,1.364
+A Pazarı,Ürün-E,LightGBM (MF hariç),965.7,1144.0,11.64,1.413
+A Pazarı,Ürün-F,Seasonal Naive,14526.2,18210.4,13.0,1.137
+A Pazarı,Ürün-F,LightGBM (MF dahil),14989.1,18259.2,13.26,1.174
+A Pazarı,Ürün-F,LightGBM (MF hariç),12924.5,16355.0,11.35,1.012
+A Pazarı,Ürün-G,Seasonal Naive,32606.3,40085.1,24.3,1.332
+A Pazarı,Ürün-G,LightGBM (MF dahil),37383.3,43541.3,27.18,1.527
+A Pazarı,Ürün-G,LightGBM (MF hariç),37332.0,42425.9,26.49,1.525
+A Pazarı,Ürün-H,Seasonal Naive,9841.4,13100.2,20.55,1.307
+A Pazarı,Ürün-H,LightGBM (MF dahil),11145.3,14983.4,22.11,1.48
+A Pazarı,Ürün-H,LightGBM (MF hariç),10512.7,14832.0,20.74,1.396
+A Pazarı,Ürün-I,Seasonal Naive,5252.9,6431.5,15.99,1.711
+A Pazarı,Ürün-I,LightGBM (MF dahil),4778.0,5565.6,14.52,1.556
+A Pazarı,Ürün-I,LightGBM (MF hariç),4945.7,5878.6,15.1,1.611
+A Pazarı,Ürün-J,Seasonal Naive,3053.2,3469.5,11.26,0.977
+A Pazarı,Ürün-J,LightGBM (MF dahil),2274.1,3300.5,7.93,0.728
+A Pazarı,Ürün-J,LightGBM (MF hariç),2586.9,3281.7,9.15,0.828
+B Pazarı,Ürün-FP,Seasonal Naive,525.0,794.1,364.32,4.324
+B Pazarı,Ürün-FP,LightGBM (MF hariç),430.8,753.7,301.47,3.548
+B Pazarı,Ürün-FQ,Seasonal Naive,2980.2,3576.1,16.81,0.817
+B Pazarı,Ürün-FQ,LightGBM (MF dahil),2617.2,2856.7,15.35,0.718
+B Pazarı,Ürün-FQ,LightGBM (MF hariç),2607.9,2824.9,15.08,0.715
+B Pazarı,Ürün-FR,Seasonal Naive,8543.2,10499.3,18.87,0.899
+B Pazarı,Ürün-FR,LightGBM (MF dahil),5215.9,6705.6,11.69,0.549
+B Pazarı,Ürün-FR,LightGBM (MF hariç),5743.1,7638.6,12.53,0.604
+B Pazarı,Ürün-FS,Seasonal Naive,245.9,297.0,20.28,0.172
+B Pazarı,Ürün-FS,LightGBM (MF dahil),298.0,440.6,24.61,0.208
+B Pazarı,Ürün-FS,LightGBM (MF hariç),291.5,440.6,23.12,0.204
+C Pazarı,Ürün  2,Seasonal Naive,38648.0,50164.7,15.73,1.122
+C Pazarı,Ürün  2,LightGBM (MF dahil),18418.4,22775.2,7.71,0.535
+C Pazarı,Ürün  2,LightGBM (MF hariç),22329.7,26855.3,9.78,0.648
+C Pazarı,Ürün 1,Seasonal Naive,0.0,0.0,,0.0
+C Pazarı,Ürün 1,LightGBM (MF hariç),0.0,0.1,,1.296
+D Pazarı,Ürün  78,Seasonal Naive,241082.6,308244.0,100.0,
+D Pazarı,Ürün  78,LightGBM (MF hariç),119680.8,192673.3,55.56,
+D Pazarı,Ürün 77,Seasonal Naive,275670.1,329441.8,5375418.48,3.805
+D Pazarı,Ürün 77,LightGBM (MF dahil),100606.0,151720.8,763997.24,1.389
+D Pazarı,Ürün 77,LightGBM (MF hariç),59072.7,94060.3,293037.97,0.815

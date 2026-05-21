@@ -1,0 +1,5 @@
+pazar,n_ay,trend,p,tau,eğim (kutu/ay)
+A Pazarı,124,no trend,0.071,-0.11,-1166
+B Pazarı,124,increasing,0.0094,0.158,416
+C Pazarı,124,increasing,0.0,0.475,5738
+D Pazarı,124,increasing,0.0047,0.172,17380
